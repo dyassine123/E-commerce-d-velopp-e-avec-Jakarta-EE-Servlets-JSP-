@@ -1,0 +1,35 @@
+09-Feb-2026 11:52:22.777 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+09-Feb-2026 11:52:22.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+09-Feb-2026 11:52:22.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+09-Feb-2026 11:52:22.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+09-Feb-2026 11:52:22.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+09-Feb-2026 11:52:22.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+09-Feb-2026 11:52:22.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-21.0.10
+09-Feb-2026 11:52:22.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+8-LTS-217
+09-Feb-2026 11:52:22.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+09-Feb-2026 11:52:22.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\daoud\OneDrive\Desktop\conncep\servlet_jsp
+09-Feb-2026 11:52:22.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\daoud\Downloads\apache-tomcat-10.1.52\apache-tomcat-10.1.52
+09-Feb-2026 11:52:22.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+09-Feb-2026 11:52:22.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\daoud\Downloads\apache-tomcat-10.1.52\apache-tomcat-10.1.52
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\daoud\OneDrive\Desktop\conncep\servlet_jsp
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\daoud\OneDrive\Desktop\conncep\servlet_jsp\temp
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\daoud\OneDrive\Desktop\conncep\servlet_jsp\conf\logging.properties
+09-Feb-2026 11:52:22.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+09-Feb-2026 11:52:22.800 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.2\lib\idea_rt.jar=60332
+09-Feb-2026 11:52:22.800 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+09-Feb-2026 11:52:22.800 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+09-Feb-2026 11:52:22.800 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+09-Feb-2026 11:52:22.809 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Java\jdk-21.0.10\bin;%JAVA_HOME%\bin;C:\Program Files\nodejs\;D:\Git\cmd;C:\Users\daoud\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\daoud\AppData\Local\Programs\Python\Python314\;C:\Users\daoud\AppData\Local\Microsoft\WindowsApps;C:\Users\daoud\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.2\bin;D:\srcFlutter\Flutter_SDK\Flutter_SDK\bin;C:\Program Files\Java\jdk-21.0.10bin;C:\Users\daoud\AppData\Roaming\npm;D:\srcFlutter\Android_SDK\Android_SDK\platform-tools;;.]
+09-Feb-2026 11:52:23.251 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+09-Feb-2026 11:52:23.275 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [801] milliseconds
+09-Feb-2026 11:52:23.346 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+09-Feb-2026 11:52:23.346 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+09-Feb-2026 11:52:23.361 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\daoud\OneDrive\Desktop\conncep\servlet_jsp\conf\Catalina\localhost\ecommerce-app_war_exploded.xml]
+09-Feb-2026 11:52:24.698 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+09-Feb-2026 11:52:24.781 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\daoud\OneDrive\Desktop\conncep\servlet_jsp\conf\Catalina\localhost\ecommerce-app_war_exploded.xml] has finished in [1,419] ms
+09-Feb-2026 11:52:24.785 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+09-Feb-2026 11:52:24.811 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1534] milliseconds
